@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Configuration
+config/.env
+.env
+
+# Logs
+logs/
+*.log
+
+# History
+.copilot_history
+
+# Session history (keep directory, ignore files)
+sessions/*.md
+!sessions/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Compiled files
+*.o
+*.out
+*.exe
+*.ll
+*.bc
+*.s
+
+# Core dumps
+core
+core.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test_output/
+*.test
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Made with Bob

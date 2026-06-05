@@ -1,0 +1,31 @@
+# Core dependencies
+python-dotenv==1.0.0
+pydantic==2.5.0
+rich==13.7.0
+prompt-toolkit==3.0.43
+click==8.1.7
+
+# MCP integration
+mcp==0.9.0
+
+# IBM BOB integration (IBM watsonx)
+ibm-watsonx-ai==0.2.0
+
+# Debugging and process management
+pexpect==4.9.0
+psutil==5.9.8
+
+# Code analysis
+tree-sitter==0.20.4
+pygments==2.17.2
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Utilities
+pyyaml==6.0.1
+toml==0.10.2
+jsonschema==4.20.0
+aiofiles==23.2.1
